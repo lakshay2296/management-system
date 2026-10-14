@@ -20,7 +20,6 @@ A desktop-based Library Management System developed using Java Swing, JDBC, and 
 * JDBC
 * MySQL
 * Git
-* GitHub
 
 ## Project Structure
 
