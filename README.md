@@ -1,6 +1,6 @@
-# Library Management System
+# Management System
 
-A desktop-based Library Management System developed using Java Swing, JDBC, and MySQL.
+A desktop-based Management System developed using Java Swing, JDBC, and MySQL.
 
 ## Features
 
